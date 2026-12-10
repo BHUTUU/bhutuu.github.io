@@ -338,6 +338,9 @@ h1 em { font-style: normal; color: var(--accent); }
   border-radius: 999px;
   background: var(--bg-soft);
   width: fit-content;
+  max-width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
   margin-bottom: 26px;
 }
 
@@ -442,4 +445,9 @@ h1 em { font-style: normal; color: var(--accent); }
   .brand span small { display: none; }
   .btn.primary { display: none; }
   .menu-panel { right: 0; min-width: 210px; }
+}
+
+@media (max-width: 420px) {
+  .tabs { border-radius: 20px; padding: 5px; gap: 5px; }
+  .tabs button { padding: 8px 14px; font-size: 0.86rem; }
 }
