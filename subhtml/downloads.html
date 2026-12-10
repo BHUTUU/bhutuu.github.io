@@ -2,57 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Downloads</title>
-  <link rel="stylesheet" href="css/downloads.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>Downloads | Suman Kumar</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="shortcut icon" href="../img/selfMeImg.png" type="image/x-icon">
 </head>
 <body>
   <header class="header">
-    <div class="left">
-      <img src="../img/selfMeImg.png" alt="Electrical Designer Logo">
-      <div>Electrical Designer</div>
-    </div>
-    <div class="mid">
-      <ul class="navbar">
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="downloads.html" class="active">Downloads</a></li>
-      </ul>
-    </div>
-    <div class="right">
-      <button class="btn" onclick="window.location.href='mailto:suman.bhutuu@gmail.com';"><b>Email</b></button>
-      <button class="btn" onclick="window.location.href='https://github.com/BHUTUU/';"><b>Github</b></button>
+    <a class="brand" href="../index.html">
+      <img src="../img/selfMeImg.png" alt="Suman Kumar">
+      <span>Suman Kumar<small>Engineer · Builder</small></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="../substation/index.html">Substation</a>
+      <a href="../electronics/index.html">Electronics</a>
+      <a href="../software/index.html">Software Dev</a>
+      <a href="../acrobatics/index.html">Acrobatics</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn primary" href="mailto:suman.bhutuu@gmail.com">Get in touch</a>
+      <div class="menu">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-panel" aria-haspopup="true">
+          Menu <span class="caret">&#9662;</span>
+        </button>
+        <div class="menu-panel" id="menu-panel" role="menu">
+          <a role="menuitem" href="downloads.html" class="active">Downloads <span>Tools, plugins and APKs</span></a>
+          <a role="menuitem" href="../index.html#about">About <span>A little more about me</span></a>
+          <a role="menuitem" href="mailto:suman.bhutuu@gmail.com">Email <span>suman.bhutuu@gmail.com</span></a>
+        </div>
+      </div>
     </div>
   </header>
-  <div id="container">
-    <h2 style="text-align: center">Downloads & Resources</h2>
-    <div class="downloads-list">
-      <div class="download-card">
-        <div class="download-title"><i class="fa fa-cogs"></i> Automation Tools</div>
-        <ul>
-          <li>Batch PDF Plotter for AutoCAD DWGs <span class="download-link">[<a href="https://github.com/BHUTUU/plotDwg" target="_blank">GitHub</a>]</span></li>
-          <li>AutoCAD Plugins <span class="download-link">[<a href="https://github.com/BHUTUU/AutocadWork" target="_blank">GitHub</a>]</span></li>
-        </ul>
+
+  <main>
+    <p class="eyebrow">Resources</p>
+    <h1>Downloads</h1>
+    <p class="lead">Tools and resources I have built or use — plugins, utilities and apps.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Batch PDF Plotter for AutoCAD DWGs</h3>
+        <p>Plot many DWGs to PDF in one go.</p>
+        <span class="tag"><a href="https://github.com/BHUTUU/plotDwg" target="_blank" rel="noopener">GitHub &rarr;</a></span>
       </div>
-      <div class="download-card">
-        <div class="download-title"><i class="fa fa-list-alt"></i> Utility Legend Generator</div>
-        <ul>
-          <li>Python & Dynamo tool for AutoCAD/Civil 3D legend creation <span class="download-link">[<a href="https://github.com/BHUTUU/LegendGenerator" target="_blank">GitHub</a>]</span></li>
-        </ul>
+      <div class="card">
+        <h3>AutoCAD Plugins</h3>
+        <p>Automation library for AutoCAD workflows.</p>
+        <span class="tag"><a href="https://github.com/BHUTUU/AutocadWork" target="_blank" rel="noopener">GitHub &rarr;</a></span>
       </div>
-      <div class="download-card">
-        <div class="download-title"><i class="fa fa-android"></i> Android APKs</div>
-        <ul>
-          <li>Kinemaster Pro APK <span class="download-link">[<a href="https://www.mediafire.com/file/d2g0nv4tqvyq7pv/KineMaster-Pro-Video-Editor-v4.8.13.12545.GP-Unlocked_[DigitBin.com].apk/file" target="_blank">Download</a>]</span></li>
-          <li>Termux APK v0.117 <span class="download-link">[<a href="https://www.mediafire.com/download/r3gezz1azuxiamr?dkey=wh162apu2zq&r=1228" target="_blank">Download</a>]</span></li>
-        </ul>
+      <div class="card">
+        <h3>Utility Legend Generator</h3>
+        <p>Python &amp; Dynamo tool for AutoCAD / Civil 3D legend creation.</p>
+        <span class="tag"><a href="https://github.com/BHUTUU/LegendGenerator" target="_blank" rel="noopener">GitHub &rarr;</a></span>
+      </div>
+      <div class="card">
+        <h3>KineMaster Pro APK</h3>
+        <p>Android video editor (Pro unlocked).</p>
+        <span class="tag"><a href="https://www.mediafire.com/file/d2g0nv4tqvyq7pv/KineMaster-Pro-Video-Editor-v4.8.13.12545.GP-Unlocked_[DigitBin.com].apk/file" target="_blank" rel="noopener">Download &rarr;</a></span>
+      </div>
+      <div class="card">
+        <h3>Termux APK v0.117</h3>
+        <p>Terminal emulator for Android.</p>
+        <span class="tag"><a href="https://www.mediafire.com/download/r3gezz1azuxiamr?dkey=wh162apu2zq&r=1228" target="_blank" rel="noopener">Download &rarr;</a></span>
       </div>
     </div>
-    <div style="margin-top: 24px; color: #ffe066; text-align: center;">
-      <b>Want to collaborate or need access?</b> <br>
-      Contact me at <a href="mailto:suman.bhutuu@gmail.com">suman.bhutuu@gmail.com</a> or connect on <a href="https://linkedin.com/in/bhutuu" target="_blank">LinkedIn</a>.
-    </div>
-  </div>
+
+    <p class="lead" style="margin-top:36px;">
+      Want to collaborate or need access? Email <a href="mailto:suman.bhutuu@gmail.com">suman.bhutuu@gmail.com</a>
+      or connect on <a href="https://linkedin.com/in/bhutuu" target="_blank" rel="noopener">LinkedIn</a>.
+    </p>
+  </main>
+
+  <footer class="footer">
+    <p style="margin:0;">&copy; 2026 Suman Kumar</p>
+    <p style="margin:0;"><a href="../index.html">Back to home</a></p>
+  </footer>
+
+  <script src="../assets/site.js"></script>
 </body>
 </html>

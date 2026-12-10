@@ -1,0 +1,2 @@
+/* Page-specific styling for the Arduino Basics topic. */
+.article pre { border-left: 2px solid var(--accent); }

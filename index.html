@@ -3,90 +3,156 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Suman Kumar | Electrical Engineer & Automation Enthusiast</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>Suman Kumar | Substation · Electronics · Software Dev · Acrobatics</title>
+  <meta name="description" content="Portfolio of Suman Kumar — substation design, electronics, software development and acrobatics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
   <link rel="shortcut icon" href="img/selfMeImg.png" type="image/x-icon">
 </head>
 <body>
+  <div class="wip-bar" role="status">
+    <span class="wip-dot"></span>
+    Work in progress &mdash; this site is still being built, some topics are placeholders.
+  </div>
+
   <header class="header">
-    <div class="left">
-      <img src="img/selfMeImg.png" alt="Electrical Designer Logo">
-      <div>Electrical Designer</div>
-    </div>
-    <div class="mid">
-      <ul class="navbar">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="subhtml/downloads.html">Downloads</a></li>
-      </ul>
-    </div>
-    <div class="right">
-      <button class="btn" onclick="window.location.href='mailto:suman.bhutuu@gmail.com';"><b>Email</b></button>
-      <button class="btn" onclick="window.location.href='https://github.com/BHUTUU/';"><b>Github</b></button>
+    <a class="brand" href="index.html">
+      <img src="img/selfMeImg.png" alt="Suman Kumar">
+      <span>Suman Kumar<small>Engineer · Builder</small></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="substation/index.html" data-tab="substation" id="nav-substation">Substation</a>
+      <a href="electronics/index.html" data-tab="electronics" id="nav-electronics">Electronics</a>
+      <a href="software/index.html" data-tab="software" id="nav-software">Software Dev</a>
+      <a href="acrobatics/index.html" data-tab="acrobatics" id="nav-acrobatics">Acrobatics</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn primary" href="mailto:suman.bhutuu@gmail.com">Get in touch</a>
+      <div class="menu">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-panel" aria-haspopup="true">
+          Menu <span class="caret">&#9662;</span>
+        </button>
+        <div class="menu-panel" id="menu-panel" role="menu">
+          <a role="menuitem" href="subhtml/downloads.html">Downloads <span>Tools, plugins and APKs</span></a>
+          <a role="menuitem" href="#about">About <span>A little more about me</span></a>
+          <a role="menuitem" href="mailto:suman.bhutuu@gmail.com">Email <span>suman.bhutuu@gmail.com</span></a>
+        </div>
+      </div>
     </div>
   </header>
-  <div id="container">
-    <!-- Hero Section -->
-    <div class="intro">
-      <div class="incircle">
-        <h1 style="margin-bottom: 0.2em;">Hi 👋, I'm Suman Kumar</h1>
-        <h3>Electrical Engineer | T&D and Infra Design | Automation & ML Enthusiast | India</h3>
-      </div>
-    </div>
-    <!-- About Me & Skills -->
-    <div class="skills-section">
-      <h2 class="section-title"><i class="fa fa-bolt"></i> About Me</h2>
-      <p>
-        I thrive at the intersection of engineering and code—turning complex challenges into streamlined, digital solutions. Whether it's automating CAD workflows, designing smarter infrastructure, or experimenting with AI, I love building tools that make real work easier and faster.
+
+  <main>
+    <section class="hero" id="about">
+      <p class="eyebrow">Portfolio &amp; Introduction</p>
+      <h1>Hi, I'm Suman Kumar.<br>I design power systems, build electronics and <em>write software</em>.</h1>
+      <p class="lead">
+        An electrical engineer working across T&amp;D and infrastructure design, automation and machine learning.
+        I like turning complex, manual work into clean digital tools — from AutoCAD plotting pipelines to embedded
+        circuits and web apps. Off the desk, I train acrobatics.
       </p>
-      <ul class="skills-list">
-        <li>🚀 Latest project: <a href="https://github.com/BHUTUU/plotDwg" target="_blank">AutoCAD Plotting Automation</a></li>
-        <li>🤝 Let’s build together: <a href="https://github.com/BHUTUU/AutocadWork" target="_blank">AutoCAD Automation Library</a></li>
-        <li>🌱 Always learning: C#, MERN Stack, and new ways to automate the future</li>
-      </ul>
-      <hr style="margin: 18px 0; border: 0; border-top: 1px solid #444;">
-      <h2 class="section-title"><i class="fa fa-cogs"></i> Languages & Tools</h2>
-      <div style="margin-bottom: 18px;">
-        <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,html,css,js,ts,nodejs,express,react,mongodb,mysql,postgres,java,dotnet,flask,git,github,linux,arduino,tensorflow,pytorch,matlab,photoshop" style="max-width:100%;height:auto;" alt="Languages & Tools" />
+      <div class="hero-actions">
+        <a class="btn primary" href="#portfolio">View portfolio</a>
+        <a class="btn" href="https://github.com/BHUTUU" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/bhutuu" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-    </div>
-    <!-- Connect Section -->
-    <div class="connect-section">
-      <p class="headpro" style="text-align:center;margin-bottom:18px;">Let's Connect!</p>
-      <p style="text-align:center;color:#ffe066;margin-bottom:18px;">I'm always open to new ideas, collaborations, or just a good engineering chat. Reach out below!</p>
-      <div class="connect-icons">
-        <a href="https://linkedin.com/in/bhutuu" target="_blank" class="connect-link" title="LinkedIn">
-          <i class="fa fa-linkedin-square"></i>
-          <span>LinkedIn</span>
-        </a>
-        <a href="https://github.com/BHUTUU" target="_blank" class="connect-link" title="GitHub">
-          <i class="fa fa-github"></i>
-          <span>GitHub</span>
-        </a>
-        <a href="https://instagram.com/suman_cubezy" target="_blank" class="connect-link" title="Instagram">
-          <i class="fa fa-instagram"></i>
-          <span>Instagram</span>
-        </a>
-        <a href="mailto:suman.bhutuu@gmail.com" class="connect-link" title="Email">
-          <i class="fa fa-envelope"></i>
-          <span>Email</span>
-        </a>
+
+      <dl class="meta">
+        <div><dt>Focus</dt><dd>Substation &amp; T&amp;D Design</dd></div>
+        <div><dt>Building</dt><dd>Automation tools, embedded systems</dd></div>
+        <div><dt>Learning</dt><dd>C#, MERN stack, ML</dd></div>
+        <div><dt>Based in</dt><dd>India</dd></div>
+      </dl>
+    </section>
+
+    <section id="portfolio" style="margin-top: 72px;" data-tabs>
+      <div class="section-head">
+        <div>
+          <h2>Portfolio</h2>
+          <p>Pick a tab for a quick look, or open the chapter for the full list of topics.</p>
+        </div>
       </div>
-    </div>
-    <!-- GitHub Stats -->
-    <div class="skills-section">
-      <h2 class="section-title"><i class="fa fa-bar-chart"></i> GitHub Stats</h2>
-      <div style="display: flex; flex-direction: column; align-items: center; gap: 12px;">
-        <img src="https://github-profile-trophy.vercel.app/?username=bhutuu&theme=onedark" alt="Trophies" style="max-width:100%;height:auto;" />
-        <img src="https://github-readme-stats.vercel.app/api?username=bhutuu&show_icons=true&theme=tokyonight" alt="GitHub Stats" style="max-width:100%;height:auto;" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhutuu&layout=compact&theme=tokyonight" alt="Top Languages" style="max-width:100%;height:auto;" />
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhutuu&theme=tokyonight" alt="Streak Stats" style="max-width:100%;height:auto;" />
+
+      <div class="tabs" role="tablist" aria-label="Portfolio categories">
+        <button type="button" role="tab" data-tab="substation" aria-selected="true">Substation</button>
+        <button type="button" role="tab" data-tab="electronics" aria-selected="false">Electronics</button>
+        <button type="button" role="tab" data-tab="software" aria-selected="false">Software Dev</button>
+        <button type="button" role="tab" data-tab="acrobatics" aria-selected="false">Acrobatics</button>
       </div>
-    </div>
-  </div>
+
+      <div class="tab-panel" role="tabpanel" data-panel="substation">
+        <p class="panel-open"><a class="btn" href="substation/index.html">Open Substation chapter &rarr;</a></p>
+        <div class="cards">
+          <a class="card" href="https://github.com/BHUTUU/LegendGenerator" target="_blank" rel="noopener">
+            <h3>Utility Legend Generator</h3>
+            <p>Python &amp; Dynamo tool that generates consistent utility legends for AutoCAD / Civil 3D drawings.</p>
+            <span class="tag">Substation · Automation</span>
+          </a>
+          <div class="card">
+            <h3>Substation Layout Design</h3>
+            <p>Placeholder — add your substation layout, SLD and earthing design projects here.</p>
+            <span class="tag">Substation</span>
+          </div>
+          <div class="card">
+            <h3>T&amp;D Infrastructure Drawings</h3>
+            <p>Placeholder — transmission &amp; distribution drafting and design work.</p>
+            <span class="tag">T&amp;D</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" data-panel="electronics" hidden>
+        <p class="panel-open"><a class="btn" href="electronics/index.html">Open Electronics chapter &rarr;</a></p>
+        <div class="cards">
+          <div class="card">
+            <h3>Electronics Projects</h3>
+            <p>Placeholder — Arduino / embedded projects, sensors and circuit builds go here.</p>
+            <span class="tag">Electronics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" data-panel="software" hidden>
+        <p class="panel-open"><a class="btn" href="software/index.html">Open Software Dev chapter &rarr;</a></p>
+        <div class="cards">
+          <a class="card" href="https://github.com/BHUTUU/plotDwg" target="_blank" rel="noopener">
+            <h3>AutoCAD Plotting Automation</h3>
+            <p>Batch PDF plotter for AutoCAD DWGs — latest project.</p>
+            <span class="tag">C# · Automation</span>
+          </a>
+          <a class="card" href="https://github.com/BHUTUU/AutocadWork" target="_blank" rel="noopener">
+            <h3>AutoCAD Automation Library</h3>
+            <p>Reusable library for automating AutoCAD workflows.</p>
+            <span class="tag">Open source</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" data-panel="acrobatics" hidden>
+        <p class="panel-open"><a class="btn" href="acrobatics/index.html">Open Acrobatics chapter &rarr;</a></p>
+        <div class="cards">
+          <div class="card">
+            <h3>Acrobatics</h3>
+            <p>Placeholder — training clips, routines and progress go here.</p>
+            <span class="tag">Acrobatics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer class="footer">
-    <p>Professional Electrical Designer Portfolio &copy; 2024</p>
+    <p style="margin:0;">&copy; 2026 Suman Kumar</p>
+    <p style="margin:0;">
+      <a href="mailto:suman.bhutuu@gmail.com">Email</a> ·
+      <a href="https://github.com/BHUTUU" target="_blank" rel="noopener">GitHub</a> ·
+      <a href="https://instagram.com/suman_cubezy" target="_blank" rel="noopener">Instagram</a>
+    </p>
   </footer>
+
+  <script src="assets/site.js"></script>
 </body>
 </html>
-

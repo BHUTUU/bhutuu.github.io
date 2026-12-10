@@ -1,0 +1,184 @@
+/* ---------- Chapter (hub) pages ---------- */
+.search-wrap { position: relative; max-width: 560px; margin: 0 0 36px; }
+
+.search {
+  width: 100%;
+  font: inherit;
+  font-size: 0.98rem;
+  color: var(--text);
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 13px 20px 13px 44px;
+  outline: none;
+  transition: border-color 0.18s, background 0.18s;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238b9099' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l4 4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: 18px center;
+}
+
+.search::placeholder { color: var(--muted); }
+.search:focus { border-color: var(--accent); background-color: #15181d; }
+.search::-webkit-search-cancel-button { filter: invert(1) opacity(0.4); }
+
+.toc { display: flex; flex-direction: column; gap: 10px; }
+
+.topic-group {
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 22px 0 4px;
+}
+
+.topic-group:first-child { margin-top: 0; }
+
+.topic-items {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg-soft);
+}
+
+.topic {
+  display: grid;
+  grid-template-columns: 46px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.18s;
+}
+
+.topic + .topic { border-top: 1px solid var(--line); }
+
+.topic:hover { background: #171a1f; }
+
+.topic-num {
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  letter-spacing: 0.06em;
+}
+
+.topic-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+
+.topic-title { font-weight: 550; font-size: 0.98rem; }
+
+.topic-desc { font-size: 0.86rem; color: var(--muted); }
+
+.topic-meta {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+.topic mark {
+  background: rgba(255, 210, 74, 0.18);
+  color: var(--accent);
+  border-radius: 3px;
+  padding: 0 1px;
+}
+
+@media (max-width: 520px) {
+  .topic { grid-template-columns: 32px 1fr; padding: 16px 16px; gap: 12px; }
+  .topic-meta { display: none; }
+}
+
+/* ---------- Topic (article) pages ---------- */
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.article-meta .crumb { text-decoration: none; color: var(--muted); }
+.article-meta .crumb:hover { color: var(--text); }
+.article-meta .sep { opacity: 0.4; }
+
+.article-meta .pill {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--accent);
+}
+
+.article { max-width: 720px; }
+
+.article h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); margin-bottom: 16px; }
+
+.article h2 {
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+  margin: 40px 0 12px;
+  font-weight: 600;
+}
+
+.article p { color: #c3c6cb; margin: 0 0 14px; }
+
+.article ul, .article ol { color: #c3c6cb; padding-left: 22px; margin: 0 0 16px; }
+.article li { margin-bottom: 6px; }
+
+.article code {
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.88em;
+  background: #1b1e23;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+
+.article pre {
+  background: #101216;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+  overflow-x: auto;
+  margin: 0 0 18px;
+}
+
+.article pre code { background: none; border: 0; padding: 0; font-size: 0.86rem; line-height: 1.55; }
+
+.article blockquote {
+  margin: 0 0 18px;
+  padding: 12px 18px;
+  border-left: 2px solid var(--accent);
+  background: var(--bg-soft);
+  border-radius: 0 10px 10px 0;
+  color: #c3c6cb;
+}
+
+.article img { max-width: 100%; border-radius: 10px; border: 1px solid var(--line); }
+
+.topic-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 56px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+}
+
+.topic-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+  transition: color 0.18s;
+}
+
+.topic-nav a:hover { color: var(--accent); }

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Substation | Suman Kumar</title>
+  <meta name="description" content="Substation design topics and notes — layouts, single line diagrams, earthing and more.">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/hub.css">
+  <link rel="shortcut icon" href="../img/selfMeImg.png" type="image/x-icon">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="../index.html">
+      <img src="../img/selfMeImg.png" alt="Suman Kumar">
+      <span>Suman Kumar<small>Engineer · Builder</small></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="active">Substation</a>
+      <a href="../electronics/index.html">Electronics</a>
+      <a href="../software/index.html">Software Dev</a>
+      <a href="../acrobatics/index.html">Acrobatics</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn primary" href="mailto:suman.bhutuu@gmail.com">Get in touch</a>
+      <div class="menu">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-panel" aria-haspopup="true">
+          Menu <span class="caret">&#9662;</span>
+        </button>
+        <div class="menu-panel" id="menu-panel" role="menu">
+          <a role="menuitem" href="../subhtml/downloads.html">Downloads <span>Tools, plugins and APKs</span></a>
+          <a role="menuitem" href="../index.html#about">About <span>A little more about me</span></a>
+          <a role="menuitem" href="mailto:suman.bhutuu@gmail.com">Email <span>suman.bhutuu@gmail.com</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <p class="eyebrow">Chapter</p>
+    <h1>Substation</h1>
+    <p class="lead">Notes, layouts and design work on substations and T&amp;D infrastructure — pick a topic to open it.</p>
+
+    <div class="search-wrap">
+      <input id="topic-search" class="search" type="search" placeholder="Search substation topics…  (press /)" aria-label="Search substation topics" autocomplete="off">
+    </div>
+
+    <div id="topic-list" class="toc">
+      <h2 class="topic-group">Design &amp; Drawings</h2>
+      <div class="topic-items">
+        <a class="topic" data-topic href="single-line-diagram/index.html">
+          <span class="topic-num">01</span>
+          <span class="topic-body">
+            <span class="topic-title">Single Line Diagram</span>
+            <span class="topic-desc">Symbols, switches, breakers and how an SLD reads.</span>
+          </span>
+          <span class="topic-meta">Design</span>
+        </a>
+        <a class="topic" data-topic href="busbar-layout/index.html">
+          <span class="topic-num">02</span>
+          <span class="topic-body">
+            <span class="topic-title">Busbar Layout</span>
+            <span class="topic-desc">Arrangement options and clearances inside a switchyard.</span>
+          </span>
+          <span class="topic-meta">Design</span>
+        </a>
+        <a class="topic" data-topic href="earthing-system/index.html">
+          <span class="topic-num">03</span>
+          <span class="topic-body">
+            <span class="topic-title">Earthing System</span>
+            <span class="topic-desc">Why earthing matters and the common grid types.</span>
+          </span>
+          <span class="topic-meta">Design</span>
+        </a>
+      </div>
+
+      <h2 class="topic-group">Tools &amp; Automation</h2>
+      <div class="topic-items">
+        <a class="topic" data-topic href="legend-generator/index.html">
+          <span class="topic-num">04</span>
+          <span class="topic-body">
+            <span class="topic-title">Utility Legend Generator</span>
+            <span class="topic-desc">Python &amp; Dynamo tool for consistent AutoCAD / Civil 3D legends.</span>
+          </span>
+          <span class="topic-meta">Tool</span>
+        </a>
+      </div>
+    </div>
+
+    <p id="topic-empty" class="empty" hidden>No topics match that search.</p>
+  </main>
+
+  <footer class="footer">
+    <p style="margin:0;">&copy; 2026 Suman Kumar</p>
+    <p style="margin:0;"><a href="../index.html">Home</a> · <a href="../subhtml/downloads.html">Downloads</a></p>
+  </footer>
+
+  <script src="../assets/site.js"></script>
+  <script src="../assets/hub.js"></script>
+</body>
+</html>
