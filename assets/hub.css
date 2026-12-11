@@ -76,6 +76,7 @@ html[data-theme="light"] .search::-webkit-search-cancel-button { filter: opacity
 
 .topic-meta {
   font-size: 0.72rem;
+  white-space: nowrap;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
@@ -93,8 +94,9 @@ html[data-theme="light"] .search::-webkit-search-cancel-button { filter: opacity
 }
 
 @media (max-width: 520px) {
-  .topic { grid-template-columns: 32px 1fr; padding: 16px 16px; gap: 12px; }
+  .topic { grid-template-columns: 28px 1fr; padding: 16px 16px; gap: 12px; }
   .topic-meta { display: none; }
+  .article pre { padding: 14px; font-size: 0.82rem; }
 }
 
 /* ---------- Topic (article) pages ---------- */
