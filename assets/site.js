@@ -1,4 +1,21 @@
 (function () {
+  // Apply the saved theme before first paint so pages do not flash.
+  var saved = null;
+  try { saved = localStorage.getItem('theme'); } catch (err) {}
+  var theme = saved === 'light' || saved === 'dark'
+    ? saved
+    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.setAttribute('data-theme', theme);
+
+  document.querySelectorAll('.theme-toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      btn.setAttribute('aria-label', next === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+      try { localStorage.setItem('theme', next); } catch (err) {}
+    });
+  });
+
   var toggle = document.querySelector('.menu-toggle');
   var panel = document.querySelector('.menu-panel');
 
